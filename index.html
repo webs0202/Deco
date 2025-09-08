@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antojadas.deco - Almohadones y Muebles de Exterior</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/images/logo-antojadas.png" alt="Antojadas.deco" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+                <li><a href="#personalizar" class="nav-link">Personalizar</a></li>
+                <li><a href="#inspiracion" class="nav-link">Inspiración</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Transforma tu espacio exterior</h1>
+                <p class="hero-subtitle">Almohadones y muebles personalizados que reflejan tu estilo único</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="showSection('catalogo')">Ver Catálogo</button>
+                    <button class="btn-secondary" onclick="showSection('personalizar')">Personalizar</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-container">
+        <div class="hero-image-placeholder">
+            <div class="cushion-display">
+                <div class="cushion cushion-1"></div>
+                <div class="cushion cushion-2"></div>
+                <div class="cushion cushion-3"></div>
+                <div class="cushion cushion-4"></div>
+            </div>
+            <div class="hero-image-text">
+                <span class="hero-image-label">Almohadones Premium</span>
+                <span class="hero-image-subtitle">Resistentes al agua y UV</span>
+            </div>
+        </div>
+    </div>
+            </div>
+        </div>
+
+        <div class="featured-products">
+            <div class="container">
+                <h2 class="section-title">Productos Destacados</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Set de Almohadones">
+                        <h3>Set Mediterráneo</h3>
+                        <p>Almohadones resistentes al agua con diseños únicos</p>
+                        <button class="btn-outline" onclick="showSection('personalizar')">Personalizar</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Sillón Exterior">
+                        <h3>Sillón Oasis</h3>
+                        <p>Comodidad y estilo para tu terraza o jardín</p>
+                        <button class="btn-outline" onclick="showSection('personalizar')">Personalizar</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="/placeholder.svg?height=300&width=400" alt="Set Coordinado">
+                        <h3>Set Completo Zen</h3>
+                        <p>Conjunto coordinado para espacios amplios</p>
+                        <button class="btn-outline" onclick="showSection('personalizar')">Personalizar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo Section -->
+    <section id="catalogo" class="section">
+        <div class="container">
+            <h1 class="page-title">Catálogo de Productos</h1>
+            <p class="page-subtitle">Descubre nuestros modelos base y personalízalos a tu gusto</p>
+
+            <div class="catalog-filters">
+                <button class="filter-btn active" data-category="all">Todos</button>
+                <button class="filter-btn" data-category="almohadones">Almohadones</button>
+                <button class="filter-btn" data-category="sillones">Sillones</button>
+                <button class="filter-btn" data-category="sets">Sets</button>
+            </div>
+
+            <div class="catalog-grid">
+                <!-- Almohadones -->
+                <div class="catalog-item" data-category="almohadones">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Almohadón Cuadrado">
+                    <div class="catalog-content">
+                        <h3>Almohadón Cuadrado Clásico</h3>
+                        <p>Perfecto para sillas y bancos. Resistente al agua y UV.</p>
+                        <div class="catalog-features">
+                            <span>50x50cm</span>
+                            <span>Impermeable</span>
+                            <span>Anti-UV</span>
+                        </div>
+                        <div class="catalog-price">Desde $25.000</div>
+                        <button class="btn-primary" onclick="showSection('personalizar')">Personalizar</button>
+                    </div>
+                </div>
+
+                <div class="catalog-item" data-category="almohadones">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Almohadón Rectangular">
+                    <div class="catalog-content">
+                        <h3>Almohadón Rectangular Lumbar</h3>
+                        <p>Ideal para respaldos y apoyo lumbar en exteriores.</p>
+                        <div class="catalog-features">
+                            <span>60x40cm</span>
+                            <span>Relleno premium</span>
+                            <span>Funda removible</span>
+                        </div>
+                        <div class="catalog-price">Desde $30.000</div>
+                        <button class="btn-primary" onclick="showSection('personalizar')">Personalizar</button>
+                    </div>
+                </div>
+
+                <!-- Sillones -->
+                <div class="catalog-item" data-category="sillones">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Sillón Individual">
+                    <div class="catalog-content">
+                        <h3>Sillón Individual Relax</h3>
+                        <p>Comodidad máxima para momentos de relajación.</p>
+                        <div class="catalog-features">
+                            <span>Estructura aluminio</span>
+                            <span>Cojines incluidos</span>
+                            <span>Reclinable</span>
+                        </div>
+                        <div class="catalog-price">Desde $180.000</div>
+                        <button class="btn-primary" onclick="showSection('personalizar')">Personalizar</button>
+                    </div>
+                </div>
+
+                <!-- Sets -->
+                <div class="catalog-item" data-category="sets">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Set Completo">
+                    <div class="catalog-content">
+                        <h3>Set Completo Terraza</h3>
+                        <p>Mesa + 4 sillas + almohadones coordinados.</p>
+                        <div class="catalog-features">
+                            <span>6 piezas</span>
+                            <span>Colores coordinados</span>
+                            <span>Garantía 2 años</span>
+                        </div>
+                        <div class="catalog-price">Desde $450.000</div>
+                        <button class="btn-primary" onclick="showSection('personalizar')">Personalizar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personalizar Section -->
+    <section id="personalizar" class="section">
+        <div class="container">
+            <h1 class="page-title">Personaliza tu Producto</h1>
+            <p class="page-subtitle">Visualiza y personaliza tu almohadón en tiempo real</p>
+
+            <div class="customizer-container">
+                <div class="customizer-viewer">
+                    <div id="canvas-container">
+                        <canvas id="three-canvas"></canvas>
+                </div>
+
+                <div class="customizer-panel">
+                    <div class="customizer-tabs">
+                        <button class="tab-btn active" data-tab="colores">Colores</button>
+                        <button class="tab-btn" data-tab="texturas">Texturas</button>
+                        <button class="tab-btn" data-tab="patrones">Patrones</button>
+                    </div>
+
+                    <div class="tab-content active" id="colores">
+                        <h3>Selecciona el Color</h3>
+                        <div class="color-grid">
+                            <div class="color-option active" data-color="#F5E6D3" style="background-color: #F5E6D3;"></div>
+                            <div class="color-option" data-color="#E8D5B7" style="background-color: #E8D5B7;"></div>
+                            <div class="color-option" data-color="#A0522D" style="background-color: #A0522D;"></div>
+                            <div class="color-option" data-color="#8B7355" style="background-color: #8B7355;"></div>
+                            <div class="color-option" data-color="#D2B48C" style="background-color: #D2B48C;"></div>
+                            <div class="color-option" data-color="#CD853F" style="background-color: #CD853F;"></div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="texturas">
+                        <h3>Selecciona la Textura</h3>
+                        <div class="texture-grid">
+                            <div class="texture-option active" data-texture="liso">
+                                <div class="texture-preview texture-liso"></div>
+                                <span>Liso</span>
+                            </div>
+                            <div class="texture-option" data-texture="rugoso">
+                                <div class="texture-preview texture-rugoso"></div>
+                                <span>Rugoso</span>
+                            </div>
+                            <div class="texture-option" data-texture="tejido">
+                                <div class="texture-preview texture-tejido"></div>
+                                <span>Tejido</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="patrones">
+                        <h3>Selecciona el Patrón</h3>
+                        <div class="pattern-grid">
+                            <div class="pattern-option active" data-pattern="solido">
+                                <div class="pattern-preview pattern-solido"></div>
+                                <span>Sólido</span>
+                            </div>
+                            <div class="pattern-option" data-pattern="rayas">
+                                <div class="pattern-preview pattern-rayas"></div>
+                                <span>Rayas</span>
+                            </div>
+                            <div class="pattern-option" data-pattern="geometrico">
+                                <div class="pattern-preview pattern-geometrico"></div>
+                                <span>Geométrico</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="customizer-actions">
+                        <button class="btn-secondary" id="save-design">Guardar Diseño</button>
+                        <button class="btn-primary" id="request-quote">Solicitar Presupuesto</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inspiración Section -->
+    <section id="inspiracion" class="section">
+        <div class="container">
+            <h1 class="page-title">Galería de Inspiración</h1>
+            <p class="page-subtitle">Descubre cómo nuestros productos transforman espacios reales</p>
+
+            <div class="inspiration-filters">
+                <button class="filter-btn active" data-category="all">Todos</button>
+                <button class="filter-btn" data-category="terrazas">Terrazas</button>
+                <button class="filter-btn" data-category="jardines">Jardines</button>
+                <button class="filter-btn" data-category="balcones">Balcones</button>
+                <button class="filter-btn" data-category="piscinas">Piscinas</button>
+            </div>
+
+            <div class="inspiration-grid">
+                <div class="inspiration-item" data-category="terrazas">
+                    <img src="/placeholder.svg?height=400&width=300" alt="Terraza moderna">
+                    <div class="inspiration-overlay">
+                        <h3>Terraza Moderna</h3>
+                        <p>Set completo en tonos beige</p>
+                    </div>
+                </div>
+                <div class="inspiration-item" data-category="jardines">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Rincón de jardín">
+                    <div class="inspiration-overlay">
+                        <h3>Rincón de Jardín</h3>
+                        <p>Almohadones en tonos tierra</p>
+                    </div>
+                </div>
+                <div class="inspiration-item" data-category="balcones">
+                    <img src="/placeholder.svg?height=500&width=300" alt="Balcón compacto">
+                    <div class="inspiration-overlay">
+                        <h3>Balcón Compacto</h3>
+                        <p>Solución para espacios pequeños</p>
+                    </div>
+                </div>
+                <div class="inspiration-item" data-category="piscinas">
+                    <img src="/placeholder.svg?height=300&width=500" alt="Área de piscina">
+                    <div class="inspiration-overlay">
+                        <h3>Área de Piscina</h3>
+                        <p>Resistente al agua y cloro</p>
+                    </div>
+                </div>
+                <div class="inspiration-item" data-category="terrazas">
+                    <img src="/placeholder.svg?height=400&width=350" alt="Terraza en azotea">
+                    <div class="inspiration-overlay">
+                        <h3>Terraza en Azotea</h3>
+                        <p>Resistente a vientos fuertes</p>
+                    </div>
+                </div>
+                <div class="inspiration-item" data-category="jardines">
+                    <img src="/placeholder.svg?height=350&width=400" alt="Comedor exterior">
+                    <div class="inspiration-overlay">
+                        <h3>Comedor Exterior</h3>
+                        <p>Set coordinado para 6 personas</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="instagram-section">
+                <h2>Síguenos en Instagram</h2>
+                <p>@antojadas.deco para más inspiración diaria</p>
+                <button class="btn-outline" onclick="window.open('https://instagram.com/antojadas.deco', '_blank')">Ver en Instagram</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="section">
+        <div class="container">
+            <h1 class="page-title">Contacto</h1>
+            <p class="page-subtitle">¿Listo para transformar tu espacio? Contáctanos para un presupuesto personalizado</p>
+
+            <div class="contact-container">
+                <div class="contact-form">
+                    <h2>Solicita tu Presupuesto</h2>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="project-type">Tipo de proyecto</label>
+                            <select id="project-type" name="project-type">
+                                <option value="">Selecciona una opción</option>
+                                <option value="almohadones">Solo almohadones</option>
+                                <option value="sillones">Sillones y muebles</option>
+                                <option value="set-completo">Set completo</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Cuéntanos sobre tu proyecto</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Describe tu espacio, colores preferidos, medidas aproximadas..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Enviar Consulta</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h2>Otras formas de contacto</h2>
+                    
+                    <div class="contact-method">
+                        <h3>WhatsApp</h3>
+                        <p>Respuesta inmediata</p>
+                        <button class="btn-whatsapp" onclick="window.open('https://wa.me/5491123456789?text=Hola! Me interesa conocer más sobre sus productos', '_blank')">
+                            Escribir por WhatsApp
+                        </button>
+                    </div>
+
+                    <div class="contact-method">
+                        <h3>Instagram</h3>
+                        <p>@antojadas.deco</p>
+                        <button class="btn-instagram" onclick="window.open('https://instagram.com/antojadas.deco', '_blank')">
+                            Seguir en Instagram
+                        </button>
+                    </div>
+
+                    <div class="contact-method">
+                        <h3>Email</h3>
+                        <p>info@antojadas.deco</p>
+                        <button class="btn-outline" onclick="window.location.href='mailto:info@antojadas.deco'">
+                            Enviar Email
+                        </button>
+                    </div>
+
+                    <div class="faq-section">
+                        <h3>Preguntas Frecuentes</h3>
+                        <div class="faq-item">
+                            <h4>¿Cuánto tiempo toma la fabricación?</h4>
+                            <p>Entre 7 a 15 días hábiles según el producto.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>¿Hacen envíos a todo el país?</h4>
+                            <p>Sí, enviamos a toda Argentina. Consulta costos.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>¿Los productos son resistentes al agua?</h4>
+                            <p>Todos nuestros productos son impermeables y anti-UV.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+    <!-- Contenedor de Notificaciones -->
+    <div id="notification-container" class="notification-container"></div>
+
+</body>
+</html>
+
+                    <div id="canvas-container">
+                        <canvas id="three-canvas"></canvas>
+                        <div class="viewer-controls">
+                            <button id="rotate-left" title="Rotar izquierda">↺</button>
+                            <button id="rotate-right" title="Rotar derecha">↻</button>
+                            <button id="zoom-in" title="Acercar">+</button>
+                            <button id="zoom-out" title="Alejar">-</button>
+                            <button id="reset-view" title="Resetear vista">⌂</button>
+                        </div>
+                    </div>
